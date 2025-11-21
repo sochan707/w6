@@ -9,7 +9,7 @@
 <body>
     <div class="container">
         <div class="top">
-            <h1>Create Account</h1>
+            <h1 style="color: rgb(38, 38, 38);">Create Account</h1>
         </div>
 
         <div class="form-detail">
@@ -83,6 +83,8 @@
                 </div>
             </div>
 
+            <br>
+
             <div class="income-input">
                 <div class="source">
                     <label for="income-source">Source of income</label><br>
@@ -92,25 +94,30 @@
                         <option>Student</option>
                     </select>
                 </div>
+
                 <div class="income-range">
                     <form>
-                        <label for="vol">Income</label><br>
-                        <input type="range" id="vol" name="vol" min="0" max="100k">
-                        <p>20k</p>
+                        <label for="vol">Income</label>
+                        <div class="range-input">
+                            <input type="range" id="vol" name="vol" min="0" max="100k">
+                            <p>20k</p>
+                        </div> 
                     </form>
                 </div>
             </div>
 
+            <br>
+
             <div class="file-age">
                 <div class="file-input">
-                    <form>
+                    <form class="upload">
                         <label for="file-upload">Upload Profile Picture</label><br>
-                        <input type="file" id="file-upload" name="file-upload">
+                        <input style="font-size: 16px;" type="file" id="file-upload" name="file-upload">
                     </form>
                 </div>
                 <div class="age-input">
                     <form class="text-form">
-                        <label class="label-name" for="age">age</label><br>
+                        <label class="label-name" for="age">Age</label>
                         <input class="input-box" type="text" id="age" name="age" placeholder="enter your age"><br>
                     </form>
                 </div>
@@ -118,7 +125,7 @@
 
             <div class="bio-input">
                 <form class="text-form">
-                    <label class="label-name" for="bio">Bio</label><br>
+                    <label class="label-name" for="bio">Bio</label>
                     <input class="input-box" type="text" id="bio" name="bio"><br>
                 </form>
             </div>

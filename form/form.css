@@ -1,5 +1,13 @@
 *{
     font-family: Arial, Helvetica, sans-serif;
+    color: rgb(67, 170, 147);
+}
+
+label{
+    font-weight: bold;
+}
+body{
+    background-color: rgb(84, 115, 149);
 }
 
 .text-form{
@@ -12,29 +20,31 @@
     .input-box{
         height: 30px;
         border-radius: 5px;
-        border: solid rgba(0, 0, 0, 0.135);
+        border: solid rgba(0, 0, 0, 0.203);
         padding: 0.5em;
         font-size: 16px;
     }
 }
 
 .container{
-    background-color: red;
-    border-radius: 15px;
+    background-color: rgb(255, 255, 255);
     max-width: 800px ;
+    border-radius: 15px;
     margin: 0 auto;
 
     .top{
-        border-bottom: 1px solid rgb(34, 56, 255);
+        border-bottom: 1px solid rgba(155, 155, 155, 0.371);
         display: flex;
         align-items: center;
         justify-content: center;
+        background-color: rgb(245, 245, 245);
+        border-radius: 15px 15px 0 0;
     }
 
     .form-detail{
         display: flex;
         flex-direction: column;
-        padding: 2em;
+        padding: 1.5em;
 
         .name{
             display: grid;
@@ -62,14 +72,96 @@
                     .Choice{
                         display: grid;
                         grid-template-columns: repeat(2,100px);
+
+                        .choice{
+                            label{
+                                color: black;
+                                font-weight: 100;
+                            }
+                        }
                     }
                 }
                 
             }
 
             .hobbies-input{
-
+                .choice{
+                    label{
+                        color: black;
+                        font-weight: 100;
+                    }
+                }
             }
+        }
+
+        .income-input{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1em;
+            font-size: 18px;
+
+            .source{
+                select{
+                    height: 35px;
+                    border-radius: 5px;
+                    border: solid rgba(0, 0, 0, 0.135);
+                    padding: 0.5em;
+                    color: rgb(0, 0, 0);
+                }
+            }
+
+            .income-range{
+                display: flex;
+                flex-direction: column;
+
+                .range-input{
+                    display: flex;
+                    gap: 0.7em;
+
+                    p{
+                        background-color: rgb(67, 170, 147);
+                        color: white;
+                        padding: 4px;
+                        border-radius: 4px;
+                        margin: 0;
+                    }
+                }
+            }
+        }
+
+        .file-age{
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            font-size: 18px;
+            gap: 1em;
+        }
+
+        .bio-input{
+            .input-box{
+                height: 100px;
+                text-align: start;
+            }
+        }
+    }
+
+    .bottom{
+        border-top: 1px solid rgba(155, 155, 155, 0.371);
+        display: flex;
+        align-items: center;
+        justify-content: end;
+        border-radius: 0 0 15px 15px;
+        background-color: rgb(245, 245, 245);
+
+        button{
+            margin: 20px;
+            padding: 0.5em;
+            border-radius: 5px;
+            border: none;
+            height: 40px;
+            width: 90px;
+            background-color: green;
+            color: white;
+            
         }
     }
 }
