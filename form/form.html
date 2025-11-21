@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="./form.css">
+</head>
+<body>
+    <div class="container">
+        <div class="top">
+            <h1>Create Account</h1>
+        </div>
+
+        <div class="form-detail">
+            <div class="name">
+                <form class="text-form">
+                    <label class="label-name" for="fname">First name*</label>
+                    <input class="input-box" type="text" id="fname" name="fname" placeholder="enter your first name"><br>
+                </form>
+                <form class="text-form">
+                    <label class="label-name" for="lname">Last name*</label>
+                    <input class="input-box" type="text" id="lname" name="lname" placeholder="enter your last name"><br>
+                </form> 
+            </div>
+
+            <div class="emai-input">
+                <form class="text-form">
+                    <label class="label-name" for="email">Email*</label>
+                    <input class="input-box" type="text" id="email" name="email" placeholder="enter your email"><br>
+                </form> 
+            </div>
+
+            <div class="password-input">
+                <form class="text-form">
+                    <label class="label-name" for="pname">Password*</label>
+                    <input class="input-box" type="text" id="pname" name="pname" placeholder="enter your password"><br>
+                </form>
+                <form class="text-form">
+                    <label class="label-name" for="pname-again">Confirm Password*</label>
+                    <input class="input-box" type="text" id="pname-again" name="pname-again" placeholder="enter your password again"><br>
+                </form>
+                
+            </div>
+
+            <div class="gender-hobbies">
+                <div class="gender-input">
+                    <form class="text-form">
+                        <div class="title">
+                            <label class="label-name">Gender:</label><br>
+                        </div>
+                        <div class="Choice">
+                            <div class="choice">
+                                <input type="radio" id="gender" name="male" value="GENDER">
+                                <label for="gender">male</label><br>
+                            </div>
+                            <div class="choice">
+                                <input type="radio" id="gender" name="female" value="GENDER">
+                            <label for="gender">female</label><br>
+                            </div>
+                        </div>
+                        
+                    </form> 
+                </div>
+
+                <div class="hobbies-input">
+                    <form>
+                        <div class="title">
+                            <label class="label-name">Hobbies</label><br>
+                        </div>
+                        <div class="choice">
+                            <input type="checkbox" id="hobby1" name="hobby1" value="music">
+                            <label for="hobby1">Music</label>
+                            <input type="checkbox" id="hobby2" name="hobby1" value="sport">
+                            <label for="hobby2">Sports</label>
+                            <input type="checkbox" id="hobby3" name="hobby1" value="travel">
+                            <label for="hobby3">Travel</label>
+                            <input type="checkbox" id="hobby4" name="hobby1" value="movie">
+                            <label for="hobby4">Movies</label>
+                        </div>
+                        
+                    </form>
+                </div>
+            </div>
+
+            <div class="income-input">
+                <div class="source">
+                    <label for="income-source">Source of income</label><br>
+                    <select id="income-source" name="income-source">
+                        <option>Employed</option>
+                        <option>Self-employed</option>
+                        <option>Student</option>
+                    </select>
+                </div>
+                <div class="income-range">
+                    <form>
+                        <label for="vol">Income</label><br>
+                        <input type="range" id="vol" name="vol" min="0" max="100k">
+                        <p>20k</p>
+                    </form>
+                </div>
+            </div>
+
+            <div class="file-age">
+                <div class="file-input">
+                    <form>
+                        <label for="file-upload">Upload Profile Picture</label><br>
+                        <input type="file" id="file-upload" name="file-upload">
+                    </form>
+                </div>
+                <div class="age-input">
+                    <form class="text-form">
+                        <label class="label-name" for="age">age</label><br>
+                        <input class="input-box" type="text" id="age" name="age" placeholder="enter your age"><br>
+                    </form>
+                </div>
+            </div>
+
+            <div class="bio-input">
+                <form class="text-form">
+                    <label class="label-name" for="bio">Bio</label><br>
+                    <input class="input-box" type="text" id="bio" name="bio"><br>
+                </form>
+            </div>
+        </div>
+
+        <div class="bottom">
+            <button class="create-btn">Create</button>
+        </div>
+    </div>
+</body>
+</html>
